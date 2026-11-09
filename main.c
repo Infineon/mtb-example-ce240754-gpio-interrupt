@@ -58,7 +58,7 @@
 volatile bool gpio_intr_flag = false;
 const cy_stc_sysint_t intrCfg =
 {
-    .intrSrc = ((NvicMux3_IRQn << CY_SYSINT_INTRSRC_MUXIRQ_SHIFT) | CYBSP_USER_BTN1_IRQ),
+    .intrSrc = (IRQn_Type)(((NvicMux3_IRQn << CY_SYSINT_INTRSRC_MUXIRQ_SHIFT) | CYBSP_USER_BTN1_IRQ)),
     .intrPriority = GPIO_INTERRUPT_PRIORITY
 };
 
